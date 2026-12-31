@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box1{
+            height: 50px;
+            width: 50px;
+            background-color: blue;
+            animation: one 3s  ease infinite;
+
+        }
+        .box2{
+            height: 50px;
+            width: 50px;
+            background-color: aqua;
+            animation: two 3s ease infinite;
+        }
+         .box3{
+            height: 50px;
+            width: 50px;
+            background-color: brown;
+             animation: three 3s ease infinite;
+        }
+         .box4{
+            height: 50px;
+            width: 50px;
+            background-color: yellow;
+             animation: four 3s ease infinite;
+        }
+        .main{
+            height: 100vh;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            
+        }
+        @keyframes one{
+            from{
+                transform: translateX(-200px);
+            }
+            
+    
+        }
+        @keyframes two{
+                from{
+                transform: translateY(-200px);
+            }
+        }
+        @keyframes three{
+            from{
+                transform: translateY(200px);
+            }
+        }
+        @keyframes four{
+            from{
+                transform: translateX(200px);
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="main">
+    <div class="box1"></div>
+    <div class="box2"></div>
+    <div class="box3"></div>
+    <div class="box4"></div>
+
+    </div>
+   
+</body>
+</html>

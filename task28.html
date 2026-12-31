@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+        }
+        .main{
+            height: 100%;
+            display: grid;
+            grid-template-areas: "first" "second" "third" "fourth" "fifth" "sixth";
+            padding: 15px;
+            gap: 15px;
+            grid-template-rows: .1fr .1fr 1fr .1fr .1fr .1fr;
+            grid-template-columns: 1fr;
+        }
+        .one{
+            grid-area: first;
+            border: 2px solid red;
+        }
+        .two{
+            grid-area: second;
+            border: 2px solid red;
+        }
+        .three{
+            grid-area: third;
+            border: 2px solid red;
+        }
+        .four{
+            grid-area: fourth;
+            border: 2px solid red;
+        }
+        .five{
+            grid-area: fifth;
+            border: 2px solid red;
+        }
+        .six{
+            grid-area: sixth;
+            border: 2px solid red;
+        }
+        @media(min-width:767px) and (max-width:1023px){
+            .main{
+                display:grid;
+                grid-template-areas: 
+            "first first  "
+            "third third  "
+            "second fifth "
+            "fourth sixth  ";
+             grid-template-rows: .1fr .1fr 1fr .1fr;
+            grid-template-columns: .25fr 1fr  ;
+
+            }
+        }
+        @media(min-width:1024px){
+            .main{
+                 grid-template-areas: 
+            "first first first "
+            "second third fourth "
+            "second fifth fourth "
+            "sixth sixth sixth ";
+             grid-template-rows: .1fr .1fr 1fr .1fr;
+            grid-template-columns: .25fr 1fr .15fr ;
+
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="box one">header</div>
+        <div class="box two">sidebar</div>
+        <div class="box three">navigation</div>
+        <div class="box four">ads</div>
+        <div class="box five">main</div>
+        <div class="box six">footer</div>
+    </div>
+</body>
+</html>
